@@ -1,0 +1,31 @@
+/* Styling for highlight popup */
+
+/* Highlighted text style */
+.highlighted-text {
+	background: linear-gradient(90deg, #ffe066 0%, #ffd700 100%);
+	border-radius: 4px;
+	box-shadow: 0 2px 8px rgba(255, 215, 0, 0.1);
+	padding: 2px 4px;
+	font-weight: 500;
+	color: #222;
+}
+
+/* Popup style for saving highlight */
+.highlight-popup {
+	position: absolute;
+	background: #fffbe6;
+	border-radius: 8px;
+	box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+	border: 1px solid #ffe066;
+	padding: 8px 14px;
+	color: #222;
+	font-size: 15px;
+	font-family: "Segoe UI", Arial, sans-serif;
+	cursor: pointer;
+	z-index: 9999;
+	transition: box-shadow 0.2s, transform 0.1s;
+}
+.highlight-popup:hover {
+	box-shadow: 0 6px 24px rgba(255, 215, 0, 0.18);
+	transform: translateY(-2px);
+}

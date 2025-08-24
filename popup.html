@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<link rel="stylesheet" href="popup.css" />
+	</head>
+	<body>
+		<div class="popup-container">
+			<h3>Saved Highlights</h3>
+			<div id="filterSortContainer">
+				<input
+					type="text"
+					id="filterInput"
+					placeholder="Filter highlights..."
+					style="
+						margin-bottom: 10px;
+						padding: 6px 8px;
+						border-radius: 4px;
+						border: 1px solid #d1d5db;
+						font-size: 14px;
+					" />
+				<select
+					id="sortSelect"
+					style="
+						width: 100%;
+						margin-bottom: 10px;
+						padding: 6px 8px;
+						border-radius: 4px;
+						border: 1px solid #d1d5db;
+						font-size: 14px;
+					">
+					<option value="newest">Sort by Newest</option>
+					<option value="oldest">Sort by Oldest</option>
+					<option value="default">Sort by Default</option>
+				</select>
+			</div>
+			<div id="highlightsList"></div>
+
+			<div class="button-group">
+				<button id="summarizeBtn">Summarize All</button>
+				<button id="exportBtn">Export</button>
+				<button id="importBtn">Import</button>
+			</div>
+			<input
+				type="file"
+				id="importFile"
+				accept="application/json"
+				style="display: none" />
+
+			<div id="summaryBox"></div>
+		</div>
+		<script src="popup.js"></script>
+	</body>
+</html>
